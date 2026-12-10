@@ -184,3 +184,58 @@ button { font: inherit; }
   object-position: center;
   background: #071426;
 }
+
+
+/* Franja editorial animada bajo el banner */
+.identity-strip {
+  display: block;
+  height: 58px;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  background: #0d2038;
+}
+.identity-marquee {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.identity-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: lumiword-marquee 38s linear infinite;
+  will-change: transform;
+}
+.identity-marquee-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 30px;
+  padding-right: 30px;
+  color: #e8dfcf;
+  font-family: var(--serif);
+  font-size: 18px;
+  letter-spacing: .025em;
+}
+.identity-marquee-group i {
+  color: var(--gold-light);
+  font-style: normal;
+  font-size: 17px;
+}
+@keyframes lumiword-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.identity-marquee:hover .identity-marquee-track {
+  animation-play-state: paused;
+}
+@media (max-width: 560px) {
+  .identity-strip { height: 50px; }
+  .identity-marquee-group { gap: 18px; padding-right: 18px; font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .identity-marquee-track { animation: none; }
+}
