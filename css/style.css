@@ -168,8 +168,8 @@ button { font: inherit; }
 .hero-video-banner {
   position: relative;
   width: 100%;
-  height: clamp(180px, 20vw, 250px);
-  min-height: 180px;
+  height: clamp(230px, 25vw, 320px);
+  min-height: 230px;
   overflow: hidden;
   background: #071426;
   border-bottom: 1px solid rgba(214, 177, 94, .28);
@@ -189,8 +189,8 @@ button { font: inherit; }
   object-position: center;
 }
 @media (max-width: 800px) {
-  .hero-video-banner { height: clamp(145px, 27vw, 195px); min-height: 145px; }
+  .hero-video-banner { height: clamp(185px, 32vw, 240px); min-height: 185px; }
 }
 @media (max-width: 560px) {
-  .hero-video-banner { height: 145px; min-height: 145px; }
+  .hero-video-banner { height: 190px; min-height: 190px; }
 }
